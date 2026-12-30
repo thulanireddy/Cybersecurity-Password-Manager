@@ -59,9 +59,15 @@ Project Documentation
 This repository includes:
 
 Project Report
+
 Project Presentation
+
 Use Case Diagram
+
 Class Diagram
+
 Sequence Diagram
+
 Activity Diagram
+
 ER / Domain Model Diagram
