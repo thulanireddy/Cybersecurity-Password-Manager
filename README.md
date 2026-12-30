@@ -1,4 +1,5 @@
 Cybersecurity Password Manager
+
 About the Project
 
 The Cybersecurity Password Manager is a standalone, console-driven Java application engineered to protect sensitive authentication secrets through Object-Oriented Programming (OOP) and native cryptography. Using Java's Cryptography Architecture (javax.crypto and java.security) without third-party libraries, it combines SHA-256 key derivation with 128-bit AES encryption, enforces Master Password authentication with a three-attempt brute-force lockout, and persists data in a serialized binary vault (vault.dat).
